@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Ranojit Mondal Portfolio</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+background:black;
+color:white;
+}
+
+header{
+background:#111;
+padding:40px;
+}
+
+header img{
+width:180px;
+border-radius:50%;
+}
+
+section{
+padding:30px;
+margin:20px;
+background:#222;
+border-radius:10px;
+}
+
+img{
+width:250px;
+margin:10px;
+}
+
+button{
+padding:10px 20px;
+background:red;
+color:white;
+border:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="profile.jpg">
+
+<h1>Ranojit Mondal</h1>
+
+<p>Food Processing Technology Student</p>
+
+<a href="cv.pdf">
+<button>Download CV</button>
+</a>
+
+</header>
+
+<section>
+
+<h2>About Me</h2>
+
+<p>
+I am Ranojit Mondal from Sonj, Birbhum district, West Bengal.
+Currently studying Diploma in Food Processing Technology
+at Malda Polytechnic.
+</p>
+
+</section>
+
+<section>
+
+<h2>Education</h2>
+
+<p>Diploma in Food Processing Technology – Malda Polytechnic</p>
+<p>Higher Secondary – Jamalpur High School</p>
+<p>Secondary – Sonj High School</p>
+
+</section>
+
+<section>
+
+<h2>Certificates</h2>
+
+<img src="certificate1.jpg">
+<img src="certificate2.jpg">
+<img src="certificate3.jpg">
+<img src="certificate4.jpg">
+
+</section>
+
+<section>
+
+<h2>Contact</h2>
+
+<p>Email: ranojit.sonj@gmail.com</p>
+<p>Phone: 7797716097</p>
+
+</section>
+
+</body>
+
+</html>
